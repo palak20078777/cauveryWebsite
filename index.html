@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Hostel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="overlay">
+    <h1>Cauvery Hostel</h1>
+    <p>Safe • Comfortable • Student Friendly • Ragging Free</p>
+  </div>
+</header>
+
+<section class="content">
+  <div class="about">
+    <h2>About Our Hostel</h2>
+    <p>
+      Our college hostel provides a secure, disciplined, and friendly environment
+      for students. It supports academic focus along with personal development,
+      making it a perfect second home.
+    </p>
+  </div>
+
+  <h2>Hostel Facilities</h2>
+  <div class="pros">
+    <div class="card">
+      <h3>24x7 Security</h3>
+      <p>Complete safety with guards and surveillance.</p>
+    </div>
+
+    <div class="card">
+      <h3>Clean Rooms</h3>
+      <p>Regular cleaning and hygienic facilities.</p>
+    </div>
+
+    <div class="card">
+      <h3>Healthy Food</h3>
+      <p>Nutritious and balanced meals in the mess.</p>
+    </div>
+
+    <div class="card">
+      <h3>Study Environment</h3>
+      <p>Peaceful atmosphere for focused learning.</p>
+    </div>
+
+    <div class="card">
+      <h3>Wi-Fi Facility</h3>
+      <p>Internet access for study and research.</p>
+    </div>
+
+    <div class="card">
+      <h3>Community Living</h3>
+      <p>Build friendships and social skills.</p>
+    </div>
+  </div>
+</section>
+
+<section class="content">
+  <h2>Room Types & Fee Details</h2>
+  <table>
+    <tr>
+      <th>Seater</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Single Seater</td>
+      <td>Rs 26,000</td>
+    </tr>
+    <tr>
+      <td>Double Seater</td>
+      <td>Rs 13,000</td>
+    </tr>
+    <tr>
+      <td>Triple Seater</td>
+      <td>Rs 10,000</td>
+    </tr>
+  </table>
+</section>
+
+<section class="content">
+  <div class="section-box">
+    <h2>Hostel Rules & Regulation</h2>
+    <ul>
+      <li>No alcohol allowed</li>
+      <li>Attendance after 8:30 till 9:00</li>
+      <li>Entry after 8:30 is prohibited</li>
+      <li>Visitors are allowed only during visiting hours</li>
+      <li>No loud music allowed</li>
+      <li>Students entry only with ID cards</li>
+    </ul>
+  </div>
+</section>
+
+<section class="content">
+  <div class="section-box">
+    <h2>Hostel Location</h2>
+    <iframe src="https://www.google.com/maps?q=NIT%20Kurukshetra&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="content">
+  <div class="section-box">
+    <h2>Leave Form</h2>
+
+    <label>Student Name</label>
+    <input type="text" placeholder="Enter your name">
+
+    <label>Student ID</label>
+    <input type="text" placeholder="Enter student ID">
+
+    <label>Leave Start Date</label>
+    <input type="date">
+
+    <label>Leave End Date</label>
+    <input type="date">
+
+    <label>Reason</label>
+    <div class="radio-group">
+      <label><input type="radio" name="reason"> Medical</label>
+      <label><input type="radio" name="reason"> Urgent</label>
+      <label><input type="radio" name="reason"> Marriage</label>
+      <label><input type="radio" name="reason"> Other</label>
+    </div>
+
+    <textarea placeholder="Type your reason"></textarea>
+    <br>
+    <button onclick="submitForm()">Submit Leave</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 College Hostel</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
